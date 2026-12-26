@@ -1,27 +1,24 @@
 # SIDEOUT: AI volleyball match analyzer
 
-Raw match video in, play-by-play out: tracked ball and players,
-rally breakdowns, player profiles, a stat sheet, heatmaps, rally summaries and a
-scouting report. Every AI output carries a confidence; anything under 50% is
-flagged and can be corrected in the UI, which recomputes the stats.
+Raw match video in, play-by-play out: tracked players and ball, touches named as serve / pass / set / attack / block /
+dig, rallies with scores, player profiles, stats and heatmaps.
 
-**Status:** all 10 phases have a working first version. Accuracy against hand
-labels has **not** been measured yet, because no labels exist. The Label page
-creates them, and `sideout eval` scores the AI against them. See
-[REPORT.md](REPORT.md) for results, runtimes and limitations.
+**Live demo (browse only):** https://sideout-eta.vercel.app
 
-| Phase | What | State |
-|---|---|---|
-| 1 | Setup, video loading, court homography (auto + manual) | ✅ solid (conf 0.95, 4.7 px drift) |
-| 2 | Player detection, pose, tracking, teams | ✅ works; ID fragmentation remains |
-| 3 | Ball tracking, smoothing, 3D arcs, trail overlay | ⚠️ works, low recall: the bottleneck |
-| 4 | Rally segmentation, clip export, score OCR | ✅ OCR good; rally windows good |
-| 5 | Contacts + action classification | ⚠️ rule-based v1, limited by ball recall |
-| 6 | Stat sheet + heatmaps, edit → recompute | ✅ logic unit-tested |
-| 7 | Rally summaries + scouting report | ✅ template default; Claude opt-in |
-| 8 | Web UI (studded "brick" style) | ✅ |
-| 9 | Labeling tool + evaluation | ✅ tool ready, no labels yet |
-| 10 | Upload a match from the browser (background processing) | ✅ |
+| Step | How |
+|---|---|
+| Court | Line detection and a homography to real court metres |
+| Players | YOLO11-pose (pretrained) + ByteTrack, teams by jersey colour and court side |
+| Ball | YOLO11 (pretrained) + motion candidates, re-scored by a small CNN that trains itself on each match |
+| Score | EasyOCR on the scoreboard overlay, checked against volleyball's scoring rules |
+| Touches | The ball reaches a player's skeleton and its path changes |
+| **Actions** | Rules (Viterbi decoding), or a **multinomial logistic regression trained from hand corrections** once it clearly beats them |
+
+The action classifier is trained by a person going through rallies on the **Train AI** page. Each retrain is committed
+here, so the history shows how it improves. See [REPORT.md](REPORT.md) for results and limitations.
+
+This is a work in progress: touches are still missed, and stats should be read as estimates.
+Built with [Claude Code](https://claude.com/claude-code).
 
 ## Layout
 
@@ -180,3 +177,8 @@ cd hosted && vercel deploy --prod
 
 Only matches listed in `YOUTUBE` in `scripts/export_site.py` are published, once they finish analyzing.
 Run queued analyses outside the web server with `sideout worker`.
+
+## License
+
+[AGPL-3.0](LICENSE), as required by the Ultralytics YOLO11 library this project uses. Match videos aren't included and
+belong to their owners.

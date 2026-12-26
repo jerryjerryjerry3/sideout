@@ -22,3 +22,4 @@ review/
 *.mp4
 *.m4a
 .DS_Store
+scripts/download_sample.sh
