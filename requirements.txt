@@ -12,5 +12,4 @@ lap>=0.5                 # ByteTrack assignment
 torch>=2.4               # MPS on Apple silicon, CUDA on Colab
 easyocr>=1.7             # scoreboard OCR
 anthropic>=0.50          # optional: `sideout summarize --llm`
-yt-dlp>=2025.1           # only for scripts/download_sample.sh
 pytest>=8.0

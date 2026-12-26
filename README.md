@@ -40,7 +40,7 @@ backend/sideout/
 backend/tests/      pytest (score rules, stats, classifier rules, players, eval, court)
 frontend/           React + TypeScript + Vite + Tailwind
 notebooks/          finetune_ball.ipynb (Colab)
-scripts/            download_sample.sh, finish_full.sh
+scripts/            export_site.py (public site), finish_full.sh
 ```
 
 ## Setup
@@ -60,7 +60,6 @@ Model weights (`models/`) come from the Ultralytics releases:
 ## Process a match
 
 ```bash
-./scripts/download_sample.sh
 S=.venv/bin/sideout
 $S process data/raw/usa_bulgaria_2026.mp4 --id usa_bul_2026 --title "USA vs Bulgaria" --team-a USA --team-b Bulgaria
 $S players usa_bul_2026            # GPU: pose + tracking (≈ 22 fps alone on the M4)
