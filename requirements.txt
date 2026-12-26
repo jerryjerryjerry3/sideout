@@ -1,0 +1,16 @@
+# SIDEOUT backend. Python 3.11+ (tested on 3.12, macOS arm64 / Apple M4 with MPS)
+numpy>=2.0
+scipy>=1.13              # 3D ball arcs (least_squares)
+opencv-python-headless>=4.10
+fastapi>=0.115
+uvicorn[standard]>=0.30  # includes websockets (live mode)
+pydantic>=2.7
+python-multipart>=0.0.9
+imageio-ffmpeg>=0.5      # bundled ffmpeg binary (clip export)
+ultralytics>=8.3         # YOLO11-pose + detector, ByteTrack
+lap>=0.5                 # ByteTrack assignment
+torch>=2.4               # MPS on Apple silicon, CUDA on Colab
+easyocr>=1.7             # scoreboard OCR
+anthropic>=0.50          # optional: `sideout summarize --llm`
+yt-dlp>=2025.1           # only for scripts/download_sample.sh
+pytest>=8.0

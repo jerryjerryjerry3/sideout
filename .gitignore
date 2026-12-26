@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+# match data and videos stay local; only what you taught is shared
+data/*
+!data/matches/
+data/matches/*
+!data/matches/*/
+data/matches/*/*
+!data/matches/*/corrections.json
+models/*
+!models/action_model.json
+hosted/public/
+review/
+.claude/
+.env*
+*.pt
+*.npz
+*.mp4
+*.m4a
+.DS_Store

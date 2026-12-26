@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* Dark mode is class-driven so the nav toggle can override the OS setting. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* SIDEOUT "brick" look: chunky toy-brick blocks with studs. Inspired by
+   building-block games; no third-party names, logos or assets. */
+@theme {
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --color-accent: #ff7a00;
+  --color-team-a: #1f6feb;
+  --color-team-b: #e5322d;
+  --color-brick-yellow: #ffcc00;
+  --color-brick-green: #2fbf4a;
+  --color-brick-sky: #39a7ff;
+  --color-brick-ink: #1d2433;
+}
+
+html { @apply bg-[#e9eef5] text-brick-ink antialiased font-sans; }
+html.dark { @apply bg-[#141a24] text-stone-100; }
+body { background-image: radial-gradient(circle, rgb(0 0 0 / 0.05) 3px, transparent 4px); background-size: 24px 24px; }
+html.dark body { background-image: radial-gradient(circle, rgb(255 255 255 / 0.04) 3px, transparent 4px); }
+
+.eyebrow { @apply text-[11px] font-black uppercase tracking-[0.16em] opacity-70; }
+
+/* A studded brick. Set --brick to the base colour. */
+.brick {
+  --brick: #ffffff;
+  --edge: color-mix(in srgb, var(--brick) 70%, black);
+  background-color: var(--brick);
+  background-image:
+    radial-gradient(circle at 50% 45%, rgb(255 255 255 / 0.45) 0 4px, color-mix(in srgb, var(--brick) 85%, black) 5px 6px, transparent 7px);
+  background-size: 20px 20px;
+  background-position: 4px 4px;
+  border: 3px solid var(--edge);
+  border-radius: 10px;
+  box-shadow: 0 6px 0 var(--edge), inset 0 2px 0 rgb(255 255 255 / 0.35);
+}
+.brick-flat { /* studless top for text-heavy panels: studs only along the top strip */
+  --brick: #ffffff;
+  --edge: color-mix(in srgb, var(--brick) 72%, black);
+  background:
+    radial-gradient(circle at 50% 50%, rgb(255 255 255 / 0.5) 0 4px, color-mix(in srgb, var(--brick) 82%, black) 5px 6px, transparent 7px) top left / 20px 16px repeat-x,
+    var(--brick);
+  padding-top: 18px;
+  border: 3px solid var(--edge);
+  border-radius: 10px;
+  box-shadow: 0 6px 0 var(--edge);
+}
+html.dark .brick-flat, html.dark .brick { --brick: #263042; }
+
+.btn {
+  @apply inline-flex items-center gap-2 px-3 py-1.5 font-black text-sm uppercase tracking-wide select-none;
+  --brick: var(--color-brick-yellow);
+  --edge: color-mix(in srgb, var(--brick) 65%, black);
+  background: var(--brick);
+  color: #1d2433;
+  border: 3px solid var(--edge);
+  border-radius: 8px;
+  box-shadow: 0 4px 0 var(--edge), inset 0 2px 0 rgb(255 255 255 / 0.45);
+  transition: transform 60ms, box-shadow 60ms;
+}
+.btn:hover { filter: brightness(1.06); }
+.btn:active, .btn[data-on="true"] { transform: translateY(3px); box-shadow: 0 1px 0 var(--edge), inset 0 2px 0 rgb(255 255 255 / 0.3); }
+.btn:disabled { opacity: .45; pointer-events: none; }
+.btn-blue { --brick: var(--color-brick-sky); color: white; }
+.btn-green { --brick: var(--color-brick-green); color: white; }
+.btn-red { --brick: var(--color-team-b); color: white; }
+.btn-ghost { --brick: #ffffff; }
+html.dark .btn-ghost { --brick: #334056; color: white; }
+
+.tag {
+  @apply inline-flex items-center px-2 py-0.5 text-[11px] font-black uppercase tracking-wide rounded-md;
+  border: 2px solid rgb(0 0 0 / 0.25);
+  box-shadow: 0 2px 0 rgb(0 0 0 / 0.25);
+}
+
+.title-block { @apply font-black tracking-tight; text-shadow: 0 3px 0 rgb(0 0 0 / 0.15); }

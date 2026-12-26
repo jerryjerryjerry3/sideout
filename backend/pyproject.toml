@@ -1,0 +1,18 @@
+[project]
+name = "sideout"
+version = "0.1.0"
+description = "SIDEOUT: AI volleyball match analyzer"
+requires-python = ">=3.11"
+
+[project.scripts]
+sideout = "sideout.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["sideout*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

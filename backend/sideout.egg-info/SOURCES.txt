@@ -1,0 +1,15 @@
+pyproject.toml
+sideout/__init__.py
+sideout/cli.py
+sideout/court.py
+sideout/court_detect.py
+sideout/render.py
+sideout/schema.py
+sideout/stage_court.py
+sideout/store.py
+sideout/video.py
+sideout.egg-info/PKG-INFO
+sideout.egg-info/SOURCES.txt
+sideout.egg-info/dependency_links.txt
+sideout.egg-info/entry_points.txt
+sideout.egg-info/top_level.txt

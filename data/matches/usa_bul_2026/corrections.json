@@ -1,0 +1,2703 @@
+[
+{
+"frame": 154,
+"action": "serve",
+"xy": [
+779.0,
+400.0
+],
+"player_track": 2,
+"added": true
+},
+{
+"frame": 174,
+"action": "reception",
+"xy": [
+595.0,
+309.0
+],
+"player_track": 63,
+"added": true
+},
+{
+"frame": 260,
+"action": "attack",
+"xy": [
+1096.0,
+279.0
+],
+"player_track": 73,
+"added": true
+},
+{
+"frame": 271,
+"action": "reception",
+"xy": [
+921.0,
+315.0
+],
+"player_track": 4,
+"added": true
+},
+{
+"frame": 278,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 290,
+"action": "dead",
+"team": "B"
+},
+{
+"frame": 294,
+"action": "dead",
+"added": true
+},
+{
+"frame": 307,
+"action": "reception",
+"team": "A",
+"rating": 1
+},
+{
+"frame": 321,
+"action": "set",
+"team": "A",
+"added": true
+},
+{
+"frame": 346,
+"action": "attack",
+"team": "A",
+"subtype": "spike"
+},
+{
+"frame": 558,
+"deleted": true
+},
+{
+"frame": 562,
+"action": "reception",
+"xy": [
+468.0,
+537.0
+],
+"player_track": 10003,
+"added": true
+},
+{
+"frame": 570,
+"deleted": true
+},
+{
+"frame": 619,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 651,
+"action": "attack",
+"xy": [
+210.0,
+309.0
+],
+"player_track": 10001,
+"added": true
+},
+{
+"frame": 666,
+"action": "dead",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 775,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 937,
+"deleted": true
+},
+{
+"frame": 993,
+"deleted": true
+},
+{
+"frame": 993,
+"action": "serve",
+"added": true
+},
+{
+"frame": 1023,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 1074,
+"action": "set",
+"xy": [
+508.0,
+260.0
+],
+"player_track": 20069,
+"added": true
+},
+{
+"frame": 1077,
+"deleted": true
+},
+{
+"frame": 1095,
+"action": "attack",
+"xy": [
+671.0,
+226.0
+],
+"player_track": 20097,
+"added": true
+},
+{
+"frame": 1180,
+"action": "dead",
+"added": true
+},
+{
+"frame": 1282,
+"deleted": true
+},
+{
+"frame": 1380,
+"deleted": true
+},
+{
+"frame": 1470,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 1538,
+"deleted": true
+},
+{
+"frame": 1750,
+"action": "serve",
+"xy": [
+734.0,
+428.0
+],
+"player_track": 50001,
+"added": true
+},
+{
+"frame": 1926,
+"deleted": true
+},
+{
+"frame": 2183,
+"action": "serve",
+"xy": [
+749.0,
+431.0
+],
+"player_track": 60004,
+"added": true
+},
+{
+"frame": 2198,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 2275,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 2329,
+"action": "block",
+"team": "B"
+},
+{
+"frame": 2361,
+"deleted": true
+},
+{
+"frame": 2369,
+"deleted": true
+},
+{
+"frame": 2371,
+"action": "reception",
+"xy": [
+569.0,
+575.0
+],
+"player_track": 60007,
+"added": true
+},
+{
+"frame": 2378,
+"deleted": true
+},
+{
+"frame": 2416,
+"deleted": true
+},
+{
+"frame": 2416,
+"action": "set",
+"xy": [
+876.0,
+325.0
+],
+"player_track": 60005,
+"added": true
+},
+{
+"frame": 2446,
+"action": "attack",
+"xy": [
+1147.0,
+314.0
+],
+"player_track": 60004,
+"added": true
+},
+{
+"frame": 2448,
+"action": "block",
+"xy": [
+1041.0,
+249.0
+],
+"player_track": 60280,
+"added": true
+},
+{
+"frame": 2532,
+"action": "dead",
+"added": true
+},
+{
+"frame": 2756,
+"deleted": true
+},
+{
+"frame": 2804,
+"deleted": true
+},
+{
+"frame": 2811,
+"action": "serve",
+"xy": [
+762.0,
+413.0
+],
+"player_track": 70004,
+"added": true
+},
+{
+"frame": 2831,
+"deleted": true
+},
+{
+"frame": 2831,
+"action": "reception",
+"xy": [
+732.0,
+286.0
+],
+"player_track": 70150,
+"added": true
+},
+{
+"frame": 2885,
+"action": "set",
+"xy": [
+430.0,
+262.0
+],
+"player_track": 80038,
+"added": true
+},
+{
+"frame": 2910,
+"action": "attack",
+"xy": [
+224.0,
+209.0
+],
+"player_track": 80008,
+"added": true
+},
+{
+"frame": 2928,
+"action": "dead",
+"team": "B"
+},
+{
+"frame": 3244,
+"action": "reception",
+"xy": [
+1098.0,
+364.0
+],
+"player_track": 90037,
+"added": true
+},
+{
+"frame": 3271,
+"deleted": true
+},
+{
+"frame": 3282,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 3316,
+"action": "attack",
+"xy": [
+182.0,
+298.0
+],
+"player_track": 90001,
+"added": true
+},
+{
+"frame": 3331,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 3382,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 3439,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 3478,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 3507,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 3767,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 3802,
+"deleted": true
+},
+{
+"frame": 3825,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 3872,
+"action": "set",
+"team": "A",
+"rating": 2
+},
+{
+"frame": 3900,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 3907,
+"deleted": true
+},
+{
+"frame": 3914,
+"action": "dead",
+"team": "B"
+},
+{
+"frame": 3920,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 4258,
+"action": "serve",
+"added": true
+},
+{
+"frame": 4271,
+"deleted": true
+},
+{
+"frame": 4278,
+"action": "dead",
+"added": true
+},
+{
+"frame": 4279,
+"deleted": true
+},
+{
+"frame": 4564,
+"action": "serve",
+"added": true
+},
+{
+"frame": 4572,
+"action": "dead",
+"added": true
+},
+{
+"frame": 4703,
+"deleted": true
+},
+{
+"frame": 4726,
+"deleted": true
+},
+{
+"frame": 4897,
+"deleted": true
+},
+{
+"frame": 4901,
+"action": "reception",
+"team": "B",
+"added": true
+},
+{
+"frame": 4948,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 4983,
+"action": "attack",
+"added": true
+},
+{
+"frame": 4988,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 5008,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 5046,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 5074,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 5094,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 5134,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 5178,
+"action": "attack",
+"added": true
+},
+{
+"frame": 5203,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 5254,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 5286,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 5300,
+"action": "dig",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 5314,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 5549,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 5643,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 5686,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 5726,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 5731,
+"action": "block",
+"team": "A",
+"added": true
+},
+{
+"frame": 5750,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 5784,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 5841,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 6028,
+"action": "dead",
+"added": true
+},
+{
+"frame": 6095,
+"action": "serve",
+"team": "A",
+"rating": 1,
+"added": true
+},
+{
+"frame": 6169,
+"deleted": true
+},
+{
+"frame": 6176,
+"action": "reception",
+"xy": [
+529.0,
+573.0
+],
+"player_track": 160001,
+"added": true
+},
+{
+"frame": 6181,
+"deleted": true
+},
+{
+"frame": 6226,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 6260,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 6270,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 6357,
+"action": "set",
+"team": "A",
+"subtype": "spike"
+},
+{
+"frame": 6366,
+"deleted": true
+},
+{
+"frame": 6382,
+"deleted": true
+},
+{
+"frame": 6396,
+"action": "block",
+"added": true
+},
+{
+"frame": 6409,
+"action": "attack",
+"team": "A",
+"subtype": "spike"
+},
+{
+"frame": 6431,
+"deleted": true
+},
+{
+"frame": 6449,
+"action": "dead",
+"team": "B"
+},
+{
+"frame": 6638,
+"deleted": true
+},
+{
+"frame": 6717,
+"action": "reception",
+"xy": [
+250.0,
+559.0
+],
+"player_track": 170004,
+"added": true
+},
+{
+"frame": 6786,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 6827,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 6864,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 6954,
+"deleted": true
+},
+{
+"frame": 6966,
+"deleted": true
+},
+{
+"frame": 7049,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 7059,
+"deleted": true
+},
+{
+"frame": 7082,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 7089,
+"deleted": true
+},
+{
+"frame": 7121,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 7125,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 7142,
+"action": "dead",
+"team": "B",
+"rating": 0
+},
+{
+"frame": 7309,
+"deleted": true
+},
+{
+"frame": 7388,
+"deleted": true
+},
+{
+"frame": 7436,
+"action": "serve",
+"added": true
+},
+{
+"frame": 7466,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 7526,
+"action": "set",
+"team": "A",
+"rating": 0
+},
+{
+"frame": 7654,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 7856,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 7869,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 7924,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 7975,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 8004,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 8067,
+"action": "set",
+"xy": [
+959.0,
+271.0
+],
+"player_track": 220030,
+"added": true
+},
+{
+"frame": 8118,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 8346,
+"deleted": true
+},
+{
+"frame": 8403,
+"action": "serve",
+"added": true
+},
+{
+"frame": 8416,
+"deleted": true
+},
+{
+"frame": 8416,
+"action": "reception",
+"added": true
+},
+{
+"frame": 8478,
+"action": "block",
+"xy": [
+1022.0,
+298.0
+],
+"player_track": 230161,
+"added": true
+},
+{
+"frame": 8550,
+"action": "set",
+"xy": [
+495.0,
+199.0
+],
+"player_track": 230196,
+"added": true
+},
+{
+"frame": 8609,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 8639,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 8687,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 8746,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 8748,
+"action": "block",
+"added": true
+},
+{
+"frame": 8762,
+"deleted": true
+},
+{
+"frame": 8763,
+"action": "reception",
+"xy": [
+719.0,
+389.0
+],
+"player_track": 240001,
+"added": true
+},
+{
+"frame": 8819,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 8849,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 8883,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 8936,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 8960,
+"action": "attack",
+"added": true
+},
+{
+"frame": 8965,
+"deleted": true
+},
+{
+"frame": 8972,
+"deleted": true
+},
+{
+"frame": 8972,
+"action": "dead",
+"added": true
+},
+{
+"frame": 9244,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 9323,
+"action": "reception",
+"added": true
+},
+{
+"frame": 9327,
+"deleted": true
+},
+{
+"frame": 9343,
+"deleted": true
+},
+{
+"frame": 9353,
+"deleted": true
+},
+{
+"frame": 9367,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 9402,
+"action": "attack",
+"xy": [
+1130.0,
+320.0
+],
+"player_track": 270002,
+"added": true
+},
+{
+"frame": 9483,
+"deleted": true
+},
+{
+"frame": 9551,
+"deleted": true
+},
+{
+"frame": 9624,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 9697,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 9712,
+"deleted": true
+},
+{
+"frame": 9720,
+"deleted": true
+},
+{
+"frame": 9753,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 9772,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 9798,
+"deleted": true
+},
+{
+"frame": 9804,
+"action": "dig",
+"xy": [
+726.0,
+527.0
+],
+"player_track": 280005,
+"added": true
+},
+{
+"frame": 9858,
+"action": "set",
+"xy": [
+756.0,
+307.0
+],
+"player_track": 280003,
+"added": true
+},
+{
+"frame": 9891,
+"action": "attack",
+"xy": [
+1147.0,
+345.0
+],
+"player_track": 280024,
+"added": true
+},
+{
+"frame": 9900,
+"action": "dig",
+"xy": [
+565.0,
+303.0
+],
+"player_track": 280208,
+"added": true
+},
+{
+"frame": 9993,
+"deleted": true
+},
+{
+"frame": 10004,
+"action": "dig",
+"xy": [
+1016.0,
+495.0
+],
+"player_track": 280238,
+"added": true
+},
+{
+"frame": 10142,
+"action": "dead",
+"added": true
+},
+{
+"frame": 10246,
+"deleted": true
+},
+{
+"frame": 10259,
+"deleted": true
+},
+{
+"frame": 10273,
+"deleted": true
+},
+{
+"frame": 10439,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 10516,
+"deleted": true
+},
+{
+"frame": 10603,
+"action": "reception",
+"xy": [
+1064.0,
+531.0
+],
+"player_track": 290003,
+"added": true
+},
+{
+"frame": 10651,
+"deleted": true
+},
+{
+"frame": 10676,
+"action": "attack",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 10683,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 10976,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 11048,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 11092,
+"deleted": true
+},
+{
+"frame": 11105,
+"deleted": true
+},
+{
+"frame": 11247,
+"action": "dead",
+"team": "A",
+"rating": 1
+},
+{
+"frame": 11542,
+"action": "serve",
+"team": "B",
+"added": true
+},
+{
+"frame": 11866,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 11938,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 11976,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 11988,
+"deleted": true
+},
+{
+"frame": 11995,
+"action": "dig",
+"xy": [
+719.0,
+567.0
+],
+"player_track": 320003,
+"added": true
+},
+{
+"frame": 12021,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 12054,
+"action": "overpass",
+"team": "A"
+},
+{
+"frame": 12127,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 12171,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 12176,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 12311,
+"deleted": true
+},
+{
+"frame": 12398,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 12448,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 12462,
+"xy": [
+480.0,
+264.0
+],
+"player_track": 330002,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 12770,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 12798,
+"deleted": true
+},
+{
+"frame": 12825,
+"action": "reception",
+"team": "A",
+"rating": 2
+},
+{
+"frame": 12866,
+"action": "set",
+"team": "A",
+"added": true
+},
+{
+"frame": 12870,
+"deleted": true
+},
+{
+"frame": 13338,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 13569,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 13582,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 13634,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 13659,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 13670,
+"deleted": true
+},
+{
+"frame": 13866,
+"deleted": true
+},
+{
+"frame": 14029,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 14091,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 14122,
+"action": "attack",
+"xy": [
+1100.0,
+260.0
+],
+"player_track": 380068,
+"added": true
+},
+{
+"frame": 14138,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 14155,
+"action": "set",
+"team": "B",
+"added": true
+},
+{
+"frame": 14199,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 14232,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 14280,
+"action": "set",
+"team": "A",
+"added": true
+},
+{
+"frame": 14311,
+"action": "attack",
+"xy": [
+229.0,
+239.0
+],
+"player_track": 380188,
+"added": true
+},
+{
+"frame": 14324,
+"deleted": true
+},
+{
+"frame": 14324,
+"action": "dead",
+"added": true
+},
+{
+"frame": 14340,
+"deleted": true
+},
+{
+"frame": 14376,
+"deleted": true
+},
+{
+"frame": 14412,
+"deleted": true
+},
+{
+"frame": 14632,
+"action": "serve",
+"team": "A",
+"added": true
+},
+{
+"frame": 14978,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 15047,
+"action": "dead",
+"added": true
+},
+{
+"frame": 15222,
+"deleted": true
+},
+{
+"frame": 15266,
+"deleted": true
+},
+{
+"frame": 15281,
+"deleted": true
+},
+{
+"frame": 15340,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 15384,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 15417,
+"action": "attack",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 15427,
+"deleted": true
+},
+{
+"frame": 15700,
+"deleted": true
+},
+{
+"frame": 15752,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 15768,
+"deleted": true
+},
+{
+"frame": 15793,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 15838,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 15871,
+"action": "attack",
+"team": "A",
+"subtype": "spike"
+},
+{
+"frame": 15880,
+"deleted": true
+},
+{
+"frame": 16198,
+"action": "serve",
+"added": true
+},
+{
+"frame": 16231,
+"action": "dead",
+"added": true
+},
+{
+"frame": 16241,
+"deleted": true
+},
+{
+"frame": 16261,
+"deleted": true
+},
+{
+"frame": 16513,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 16532,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 16583,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 16621,
+"action": "attack",
+"added": true
+},
+{
+"frame": 16855,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 16892,
+"deleted": true
+},
+{
+"frame": 16975,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 17016,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 17058,
+"action": "dig",
+"xy": [
+493.0,
+536.0
+],
+"player_track": 480004,
+"added": true
+},
+{
+"frame": 17112,
+"action": "set",
+"team": "B",
+"added": true
+},
+{
+"frame": 17154,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 17186,
+"action": "reception",
+"added": true
+},
+{
+"frame": 17252,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 17307,
+"action": "attack",
+"added": true
+},
+{
+"frame": 17325,
+"deleted": true
+},
+{
+"frame": 17330,
+"action": "reception",
+"added": true
+},
+{
+"frame": 17334,
+"deleted": true
+},
+{
+"frame": 17377,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 17415,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 17695,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 17769,
+"action": "dead",
+"team": "A"
+},
+{
+"frame": 18100,
+"deleted": true
+},
+{
+"frame": 18118,
+"deleted": true
+},
+{
+"frame": 18240,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 18254,
+"deleted": true
+},
+{
+"frame": 18393,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 18409,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 18472,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 18506,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 18862,
+"deleted": true
+},
+{
+"frame": 18866,
+"action": "reception",
+"team": "B",
+"added": true
+},
+{
+"frame": 18917,
+"xy": [
+938.0,
+307.0
+],
+"player_track": 520002,
+"action": "set",
+"team": "B",
+"added": true
+},
+{
+"frame": 18944,
+"xy": [
+1177.0,
+320.0
+],
+"player_track": 520006,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 18958,
+"deleted": true
+},
+{
+"frame": 19260,
+"deleted": true
+},
+{
+"frame": 19273,
+"deleted": true
+},
+{
+"frame": 19275,
+"action": "serve",
+"xy": [
+639.0,
+472.0
+],
+"player_track": 530002,
+"added": true
+},
+{
+"frame": 19308,
+"deleted": true
+},
+{
+"frame": 19336,
+"deleted": true
+},
+{
+"frame": 19552,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 19569,
+"deleted": true
+},
+{
+"frame": 19610,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 19646,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 19660,
+"action": "attack",
+"team": "A",
+"subtype": "spike"
+},
+{
+"frame": 19674,
+"deleted": true
+},
+{
+"frame": 20042,
+"deleted": true
+},
+{
+"frame": 20060,
+"deleted": true
+},
+{
+"frame": 20073,
+"deleted": true
+},
+{
+"frame": 20299,
+"deleted": true
+},
+{
+"frame": 20349,
+"deleted": true
+},
+{
+"frame": 20366,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 20507,
+"deleted": true
+},
+{
+"frame": 20511,
+"action": "dig",
+"xy": [
+1012.0,
+555.0
+],
+"player_track": 560007,
+"added": true
+},
+{
+"frame": 20574,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 20624,
+"action": "attack",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 20790,
+"deleted": true
+},
+{
+"frame": 20935,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 20948,
+"action": "reception",
+"xy": [
+965.0,
+305.0
+],
+"player_track": 570060,
+"added": true
+},
+{
+"frame": 21021,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 21072,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 21294,
+"deleted": true
+},
+{
+"frame": 21377,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 21393,
+"deleted": true
+},
+{
+"frame": 21431,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 21459,
+"action": "attack",
+"xy": [
+664.0,
+336.0
+],
+"player_track": 580001,
+"added": true
+},
+{
+"frame": 21490,
+"deleted": true
+},
+{
+"frame": 21540,
+"deleted": true
+},
+{
+"frame": 21554,
+"deleted": true
+},
+{
+"frame": 21661,
+"deleted": true
+},
+{
+"frame": 21773,
+"deleted": true
+},
+{
+"frame": 21816,
+"action": "serve",
+"xy": [
+819.0,
+449.0
+],
+"player_track": 590002,
+"added": true
+},
+{
+"frame": 22072,
+"deleted": true
+},
+{
+"frame": 22099,
+"deleted": true
+},
+{
+"frame": 22407,
+"deleted": true
+},
+{
+"frame": 22420,
+"deleted": true
+},
+{
+"frame": 22624,
+"action": "reception",
+"xy": [
+785.0,
+538.0
+],
+"player_track": 610004,
+"added": true
+},
+{
+"frame": 22671,
+"xy": [
+897.0,
+402.0
+],
+"player_track": 610008,
+"action": "set",
+"team": "B",
+"added": true
+},
+{
+"frame": 22703,
+"xy": [
+245.0,
+311.0
+],
+"player_track": 610001,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 22708,
+"deleted": true
+},
+{
+"frame": 22976,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 23052,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 23099,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 23486,
+"action": "serve",
+"xy": [
+768.0,
+430.0
+],
+"player_track": 630001,
+"added": true
+},
+{
+"frame": 23505,
+"deleted": true
+},
+{
+"frame": 23565,
+"deleted": true
+},
+{
+"frame": 23803,
+"action": "serve",
+"xy": [
+542.0,
+188.0
+],
+"player_track": 640026,
+"added": true
+},
+{
+"frame": 23823,
+"action": "reception",
+"xy": [
+700.0,
+540.0
+],
+"player_track": 640001,
+"added": true
+},
+{
+"frame": 23889,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 23902,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 24175,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 24250,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 24359,
+"deleted": true
+},
+{
+"frame": 24376,
+"deleted": true
+},
+{
+"frame": 24426,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 24504,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 24552,
+"deleted": true
+},
+{
+"frame": 24586,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 24637,
+"action": "set",
+"xy": [
+800.0,
+288.0
+],
+"player_track": 660124,
+"added": true
+},
+{
+"frame": 24660,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 25001,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 25020,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 25071,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 25121,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 25156,
+"action": "dead",
+"added": true
+},
+{
+"frame": 25158,
+"deleted": true
+},
+{
+"frame": 25212,
+"deleted": true
+},
+{
+"frame": 25419,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 25490,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 25549,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 25596,
+"deleted": true
+},
+{
+"frame": 25926,
+"deleted": true
+},
+{
+"frame": 26274,
+"action": "reception",
+"xy": [
+1010.0,
+417.0
+],
+"player_track": 740001,
+"added": true
+},
+{
+"frame": 26284,
+"deleted": true
+},
+{
+"frame": 26307,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 26341,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 26387,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 26617,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 26663,
+"deleted": true
+},
+{
+"frame": 26702,
+"deleted": true
+},
+{
+"frame": 27027,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 27089,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 27130,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 27157,
+"action": "reception",
+"added": true
+},
+{
+"frame": 27166,
+"deleted": true
+},
+{
+"frame": 27175,
+"deleted": true
+},
+{
+"frame": 27190,
+"deleted": true
+},
+{
+"frame": 27208,
+"deleted": true
+},
+{
+"frame": 27223,
+"action": "set",
+"xy": [
+954.0,
+298.0
+],
+"player_track": 760134,
+"added": true
+},
+{
+"frame": 27241,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 27265,
+"deleted": true
+},
+{
+"frame": 27280,
+"deleted": true
+},
+{
+"frame": 28121,
+"action": "reception",
+"xy": [
+491.0,
+603.0
+],
+"player_track": 780006,
+"added": true
+},
+{
+"frame": 28177,
+"deleted": true
+},
+{
+"frame": 28183,
+"action": "set",
+"xy": [
+923.0,
+531.0
+],
+"player_track": 780035,
+"added": true
+},
+{
+"frame": 28254,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 28271,
+"deleted": true
+},
+{
+"frame": 28297,
+"deleted": true
+},
+{
+"frame": 28588,
+"action": "reception",
+"xy": [
+789.0,
+578.0
+],
+"player_track": 790002,
+"added": true
+},
+{
+"frame": 28591,
+"deleted": true
+},
+{
+"frame": 28643,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 28658,
+"action": "attack",
+"team": "B",
+"subtype": "tip"
+},
+{
+"frame": 28665,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 28682,
+"deleted": true
+},
+{
+"frame": 29043,
+"action": "reception",
+"xy": [
+957.0,
+571.0
+],
+"player_track": 850001,
+"added": true
+},
+{
+"frame": 29054,
+"deleted": true
+},
+{
+"frame": 29093,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 29129,
+"action": "attack",
+"team": "B"
+},
+{
+"frame": 29146,
+"deleted": true
+},
+{
+"frame": 29414,
+"deleted": true
+},
+{
+"frame": 29467,
+"action": "serve",
+"xy": [
+766.0,
+360.0
+],
+"player_track": 860002,
+"added": true
+},
+{
+"frame": 29481,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 29612,
+"action": "attack",
+"xy": [
+726.0,
+182.0
+],
+"player_track": 860276,
+"added": true
+},
+{
+"frame": 29627,
+"deleted": true
+},
+{
+"frame": 29646,
+"deleted": true
+},
+{
+"frame": 29665,
+"deleted": true
+},
+{
+"frame": 29707,
+"deleted": true
+},
+{
+"frame": 29767,
+"deleted": true
+},
+{
+"frame": 29875,
+"deleted": true
+},
+{
+"frame": 29956,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 30005,
+"action": "set",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 30038,
+"action": "attack",
+"xy": [
+248.0,
+195.0
+],
+"player_track": 870005,
+"added": true
+},
+{
+"frame": 30181,
+"deleted": true
+},
+{
+"frame": 30210,
+"deleted": true
+},
+{
+"frame": 30325,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 30404,
+"action": "reception",
+"xy": [
+538.0,
+578.0
+],
+"player_track": 880001,
+"added": true
+},
+{
+"frame": 30412,
+"deleted": true
+},
+{
+"frame": 30452,
+"action": "set",
+"xy": [
+648.0,
+294.0
+],
+"player_track": 880005,
+"added": true
+},
+{
+"frame": 30461,
+"action": "attack",
+"xy": [
+514.0,
+264.0
+],
+"player_track": 880013,
+"added": true
+},
+{
+"frame": 30479,
+"deleted": true
+},
+{
+"frame": 30748,
+"deleted": true
+},
+{
+"frame": 30832,
+"action": "reception",
+"xy": [
+512.0,
+563.0
+],
+"player_track": 890001,
+"added": true
+},
+{
+"frame": 30845,
+"deleted": true
+},
+{
+"frame": 31085,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 31171,
+"deleted": true
+},
+{
+"frame": 31289,
+"deleted": true
+},
+{
+"frame": 31316,
+"deleted": true
+},
+{
+"frame": 31421,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 31551,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 31575,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 31905,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 31939,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 31971,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 32188,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 32317,
+"deleted": true
+},
+{
+"frame": 32339,
+"deleted": true
+},
+{
+"frame": 32342,
+"action": "reception",
+"xy": [
+614.0,
+337.0
+],
+"player_track": 930007,
+"added": true
+},
+{
+"frame": 32359,
+"deleted": true
+},
+{
+"frame": 32401,
+"action": "set",
+"xy": [
+677.0,
+216.0
+],
+"player_track": 930160,
+"added": true
+},
+{
+"frame": 32770,
+"action": "serve",
+"team": "A"
+},
+{
+"frame": 32825,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 32847,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 32854,
+"deleted": true
+},
+{
+"frame": 32903,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 33094,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 33134,
+"deleted": true
+},
+{
+"frame": 33411,
+"deleted": true
+},
+{
+"frame": 33457,
+"deleted": true
+},
+{
+"frame": 33536,
+"action": "reception",
+"team": "B"
+},
+{
+"frame": 33543,
+"deleted": true
+},
+{
+"frame": 33605,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 33636,
+"xy": [
+1181.0,
+341.0
+],
+"player_track": 960005,
+"action": "attack",
+"team": "B",
+"added": true
+},
+{
+"frame": 33642,
+"deleted": true
+},
+{
+"frame": 33815,
+"deleted": true
+},
+{
+"frame": 33897,
+"deleted": true
+},
+{
+"frame": 33955,
+"deleted": true
+},
+{
+"frame": 33971,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 34399,
+"deleted": true
+},
+{
+"frame": 34401,
+"action": "reception",
+"xy": [
+899.0,
+451.0
+],
+"player_track": 980008,
+"added": true
+},
+{
+"frame": 34434,
+"deleted": true
+},
+{
+"frame": 34436,
+"action": "set",
+"xy": [
+802.0,
+447.0
+],
+"player_track": 980148,
+"added": true
+},
+{
+"frame": 34472,
+"action": "attack",
+"xy": [
+1122.0,
+322.0
+],
+"player_track": 980006,
+"added": true
+},
+{
+"frame": 34482,
+"action": "dig",
+"xy": [
+542.0,
+313.0
+],
+"player_track": 980044,
+"added": true
+},
+{
+"frame": 34516,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 34572,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 34587,
+"action": "block",
+"team": "A"
+},
+{
+"frame": 34594,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 34641,
+"action": "set",
+"xy": [
+1056.0,
+290.0
+],
+"player_track": 980385,
+"added": true
+},
+{
+"frame": 34694,
+"action": "attack",
+"team": "A"
+},
+{
+"frame": 34709,
+"action": "dig",
+"team": "B"
+},
+{
+"frame": 34768,
+"action": "set",
+"team": "B"
+},
+{
+"frame": 34804,
+"action": "attack",
+"xy": [
+1043.0,
+320.0
+],
+"player_track": 980006,
+"added": true
+},
+{
+"frame": 34824,
+"action": "dig",
+"team": "A"
+},
+{
+"frame": 35093,
+"action": "serve",
+"team": "B"
+},
+{
+"frame": 35126,
+"action": "reception",
+"team": "A"
+},
+{
+"frame": 35154,
+"action": "set",
+"team": "A"
+},
+{
+"frame": 35169,
+"action": "attack",
+"team": "A",
+"subtype": "tip"
+},
+{
+"frame": 35188,
+"deleted": true
+}
+]

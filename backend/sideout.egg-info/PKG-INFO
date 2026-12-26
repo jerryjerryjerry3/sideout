@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: sideout
+Version: 0.1.0
+Summary: SIDEOUT: AI volleyball match analyzer
+Requires-Python: >=3.11
