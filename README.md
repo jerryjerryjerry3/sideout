@@ -162,6 +162,12 @@ rallies you never correct in the match view if you want an honest test set
 cd backend && ../.venv/bin/pytest -q      # 31 tests
 ```
 
+## Training history on GitHub
+
+Each **Retrain** that changed something commits the corrections and the trained model and pushes them
+(`gitsync.py`). Turn it on in a clone with `git config sideout.autopush true`. Videos, match data and
+YOLO weights are never committed.
+
 ## Public site (Vercel)
 
 https://sideout-eta.vercel.app is a read-only build: browsing only, with video from YouTube's embedded player and
