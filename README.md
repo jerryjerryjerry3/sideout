@@ -3,7 +3,6 @@
 Raw match video in, play-by-play out: tracked players and ball, touches named as serve / pass / set / attack / block /
 dig, rallies with scores, player profiles, stats and heatmaps.
 
-**Live demo (browse only):** https://sideout-eta.vercel.app
 
 | Step | How |
 |---|---|
